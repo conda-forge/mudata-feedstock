@@ -1,6 +1,6 @@
 {% set python_min = "3.12" %}
 {% set name = "mudata" %}
-{% set version = "0.4.1" %}
+{% set version = "0.4.2" %}
 
 package:
   name: {{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/mudata-{{ version }}.tar.gz
-  sha256: 41dba7f83b7caf66e070292c4a7429aecdc841c6e7931558175d6c2528ce7f3c
+  sha256: 4ad1d6f358425fb746ee701f8fd7d24febda4f672cc81304913159339980ded5
 
 build:
   number: 0
